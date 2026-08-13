@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 02 · Curves and colour — Lesson &middot; DSGN 107</title>
+<link rel="stylesheet" href="../style.css?v=518163b1">
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="../index.html"><b>DSGN 107</b> <span>Digital Illustration</span></a>
+</header>
+<main>
+<nav class="crumb"><a href="../index.html">All weeks</a><span>/</span><a href="index.html">Week 2</a><span>/</span><em>Lesson</em></nav>
+<article class="doc"><h1 id="week-02--curves-and-colour--lesson">Week 02 · Curves and colour
+— Lesson</h1>
+<p><strong>DSGN 107 · Digital Illustration</strong></p>
+<p><strong>Read this before the session.</strong> About 15 minutes.
+Terms follow the <a href="../reference/glossary.html">Glossary</a>.</p>
+<hr />
+<h2 id="by-the-end-of-this-week-you-can">By the end of this week you
+can</h2>
+<ol type="1">
+<li><strong>2.1</strong> Draw and adjust a Bézier curve so it goes where
+you intend, placing anchor points at the extremes rather than wherever
+the click landed.</li>
+<li><strong>2.2</strong> Edit an existing path — move, add, remove and
+convert points — to change a form you already built.</li>
+<li><strong>2.3</strong> Define a colour once and apply it by reference,
+so changing the definition changes every place it is used.</li>
+<li><strong>2.4</strong> Set a stroke's weight and profile as a drawing
+decision rather than a default.</li>
+</ol>
+<hr />
+<h2 id="1--the-curve-practice-was-hard-that-is-the-expected-result">1 ·
+The curve practice was hard. That is the expected result.</h2>
+<p>You were asked to trace one curved edge using no more than six anchor
+points, and it probably fought you.</p>
+<p><strong>Nearly everyone finds this difficult, and it is not a drawing
+problem.</strong> It is an unfamiliar geometry with a rule nobody has
+told you yet. Once you have the rule, the same task takes about a fifth
+as long.</p>
+<p>Here is the rule.</p>
+<hr />
+<h2
+id="2--points-at-the-extremes-handles-along-the-direction-of-travel">2 ·
+Points at the extremes, handles along the direction of travel</h2>
+<p>A Bézier curve is defined by anchor points and by
+<strong>handles</strong> — the levers extending from each point that
+decide how the curve leaves it.</p>
+<p>Two instructions cover most of what makes curves behave:</p>
+<p><strong>Put anchor points at the extremes of a curve.</strong> The
+top of an arc. The bottom. The leftmost and rightmost edges of a circle.
+Not partway up a slope, and not wherever your click happened to
+land.</p>
+<p><strong>Pull handles along the direction the curve is
+travelling.</strong> At the top of an arc, the curve is moving
+horizontally — so the handle is horizontal. At the leftmost point of a
+circle, the curve is moving vertically, so the handle is vertical.</p>
+<p><strong>Why this works.</strong> A curve between two extremes is a
+single, simple arc, and one handle at each end is enough to describe it.
+A point placed halfway up a slope is describing nothing the curve was
+not already doing — it just gives you a fourth thing to get wrong.</p>
+<p>The practical test: <strong>a circle needs four points.</strong> If
+yours has nine, the extra five are not adding accuracy, they are adding
+places for the shape to go wrong later.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th></th>
+<th>Points at the extremes</th>
+<th>Points wherever the click landed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Points in a simple arc</td>
+<td>2</td>
+<td>5 to 9</td>
+</tr>
+<tr>
+<td>Adjusting the curve</td>
+<td>Move one handle</td>
+<td>Move several points and rebalance</td>
+</tr>
+<tr>
+<td>Shape after editing</td>
+<td>Still smooth</td>
+<td>Lumpy, and hard to say why</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="3--editing-an-existing-path">3 · Editing an existing path</h2>
+<p>This week you go back into the form you built in week 1 rather than
+starting again.</p>
+<p><strong>Four moves, and you need all of them:</strong></p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Move</th>
+<th>What it does</th>
+<th>When you reach for it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Move a point</strong></td>
+<td>Shifts the anchor, curve follows</td>
+<td>The edge is nearly right</td>
+</tr>
+<tr>
+<td><strong>Add a point</strong></td>
+<td>New anchor on an existing path</td>
+<td>You need detail that isn't there</td>
+</tr>
+<tr>
+<td><strong>Remove a point</strong></td>
+<td>Deletes an anchor, curve re-forms between neighbours</td>
+<td>Too many points, lumpy curve</td>
+</tr>
+<tr>
+<td><strong>Convert a point</strong></td>
+<td>Corner ↔︎ smooth</td>
+<td>A hard angle should be a curve, or the reverse</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Rebuilding from scratch is not editing.</strong> Starting
+over feels cleaner and it is often faster in the moment, but it skips
+2.2 entirely — and 2.2 is what you are assessed on.</p>
+<p><strong>Only rebuild the edges that are actually wrong.</strong> Some
+of what primitives made last week is exactly right. Leave it. Rebuilding
+what already works is not the exercise, and it burns the time you need
+for the colour half.</p>
+<hr />
+<h2 id="4--a-stroke-is-a-decision">4 · A stroke is a decision</h2>
+<p>A stroke has a <strong>weight</strong> — how thick — and a
+<strong>profile</strong> — whether it stays that thickness along its
+length or swells and tapers.</p>
+<p>Both change what a drawing says. A uniform hairline reads as
+technical, drafted, neutral. A stroke that thickens in the middle and
+tapers at the ends reads as drawn by a hand.</p>
+<p><strong>Neither is a default you should accept.</strong> The stroke
+you have is the one the software gave you until you decide otherwise.
+This is the smallest outcome in the week, and the point is only that you
+make the choice rather than inherit it.</p>
+<hr />
+<h2
+id="5--two-colours-that-look-identical-and-behave-completely-differently">5
+· Two colours that look identical and behave completely differently</h2>
+<p>This is the week's second argument, and the more consequential
+one.</p>
+<p><strong>Picked colour.</strong> You select an object, open the colour
+picker, choose a green, apply it. Then the next object. Then the next.
+Forty objects, forty acts of picking.</p>
+<p><strong>Defined colour.</strong> You define a green
+<strong>once</strong> — your application will have its own name for this
+— and then apply that definition by reference wherever it is needed.</p>
+<p><strong>On screen the two files are identical.</strong> Same image,
+same greens, no visible difference of any kind.</p>
+<p><strong>Now change the green.</strong></p>
+<p>The defined file: change the definition once. Every place it was used
+moves. Two seconds.</p>
+<p>The picked file: nothing happens. You now select forty objects one at
+a time and repick each. And you will miss some, and the ones you miss
+will be very slightly wrong, and you will find them at the worst
+moment.</p>
+<h3 id="why-this-is-worth-10-of-your-course-grade">Why this is worth 10%
+of your course grade</h3>
+<p>Because your project is a <em>system</em>. You are making an
+illustration system, a concept piece, and an infographic that all have
+to look like they belong to each other. A brand colour that shifts —
+because the print context needs it, because a critique said it was too
+warm, because you changed your mind — has to shift everywhere at
+once.</p>
+<p><strong>Colouring object by object produces the same picture and none
+of the credit.</strong> It is one of three things opened and checked in
+the working file this week, and the same gap costs 20% of the project at
+Phase 4.</p>
+<hr />
+<h2 id="6--the-three-things-that-get-opened">6 · The three things that
+get opened</h2>
+<p>Your submission this week is assessed on the <strong>working
+file</strong>, not the picture.</p>
+<p>Three checks, each of which takes seconds:</p>
+<ol type="1">
+<li><strong>Are there curves that were adjusted after being
+drawn?</strong> Not just placed — moved, converted, refined.</li>
+<li><strong>Are layers named and grouped by what the parts
+are?</strong></li>
+<li><strong>Does changing one colour definition move the
+illustration?</strong></li>
+</ol>
+<p>A student can produce an excellent-looking rebuild and fail all
+three. That gap — between the task and the outcome — is graded here for
+the first time, and it is graded cheaply on purpose.</p>
+<hr />
+<h2 id="self-check">Self-check</h2>
+<p>Answer these before the session. If you cannot, re-read the section
+named.</p>
+<ol type="1">
+<li>Where do anchor points go on a curve, and where do the handles
+point? <em>(§2)</em></li>
+<li>How many points does a circle need? <em>(§2)</em></li>
+<li>Name the four editing moves. Which one turns a corner into a curve?
+<em>(§3)</em></li>
+<li>Why is rebuilding from scratch a problem this week, when it produces
+the same shape? <em>(§3)</em></li>
+<li>Two files look identical. What single action tells you which one
+used defined colour? <em>(§5)</em></li>
+<li>Name the three things checked in your working file. Which of them is
+visible in the picture? <em>(§6)</em></li>
+</ol>
+<hr />
+<h2 id="before-the-session">Before the session</h2>
+<p><strong>Required — about 60 minutes.</strong></p>
+<ul>
+<li><strong>Bring your week 1 version-two file.</strong> The week's
+assessment operates on it. Without it you cannot sit the summative on
+the intended terms.</li>
+<li><strong>Curve practice, 30 minutes:</strong> trace a single
+continuous curved edge — a river on a map, the outline of a leaf — using
+no more than six anchor points. Keep the file; it is not submitted.</li>
+<li>Add one entry to your style development record: which of your two
+week 1 files you would rather show someone, and why.</li>
+</ul>
+<p><strong>Recommended.</strong></p>
+<ul>
+<li>Any short reference on Bézier handles. The geometry is worth meeting
+twice.</li>
+</ul>
+</article>
+</main>
+<footer>
+  <p>DSGN 107 &middot; Digital Illustration</p>
+  <p class="fine">Student materials, generated from course source.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 6 slides &middot; DSGN 107</title>
+<link rel="stylesheet" href="../style.css?v=518163b1">
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="../index.html"><b>DSGN 107</b> <span>Digital Illustration</span></a>
+</header>
+<main>
+<nav class="crumb"><a href="../index.html">All weeks</a><span>/</span><a href="index.html">Week 6</a><span>/</span><em>Slides</em></nav>
+<h1>Week 6 slides<span class="sub">Testing what it does</span></h1><p class="rvnote">What was on screen in class. Arrow keys or click to move.</p><div class="deckwrap" id="deckwrap"><div class="deck" id="deck" tabindex="0"><section class="slide"><div class="stext"><p class="sn">1 / 12</p><h2>Title</h2><div class="sbody"><p>DSGN 107 · Digital Illustration<br />
+<strong>Week 6 — Testing what it does</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">2 / 12</p><h2>Today</h2><div class="sbody">
+
+<p><strong>This is a launch and a check.</strong></p>
+<p>Not a work session.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">3 / 12</p><h2>Lesson outcomes</h2><div class="sbody">
+
+<p><strong>6.1</strong> Run a comprehension test on members of an
+intended audience and record what they got wrong, not what they
+liked.<br />
+<strong>6.2</strong> Trace one specific wrong answer to one specific
+thing in the piece, and change that thing.<br />
+<strong>6.3</strong> Prepare artwork against a named production
+context's stated constraints.<br />
+<strong>6.4</strong> State how a substitute audience differs from the
+intended one, and what that does to the result.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">4 / 12</p><h2>Roll-call</h2><div class="sbody">
+
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">5 / 12</p><h2>Right answer, or opinion</h2><div class="sbody">
+
+<p>"What does this say?" · "Which is biggest?" · "What happened
+first?"</p>
+<p>against</p>
+<p>"Do you like it?" · "Does this work?" · <strong>"Is it
+clear?"</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">6 / 12</p><h2>The test</h2><div class="sbody">
+
+<p><strong>Could I mark this answer right or wrong?</strong></p>
+<p>If not, it is not a comprehension question.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">7 / 12</p><h2>Your questions, one at a time</h2><div class="sbody">
+
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">8 / 12</p><h2>If they are not your audience</h2><div class="sbody">
+
+<p>Write down <strong>how they differ</strong> and <strong>what that
+does to the result.</strong></p>
+<p>Now — not as an apology afterwards.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">9 / 12</p><h2>What has to come back</h2><div class="sbody">
+
+<p><strong>A wrong answer.</strong><br />
+<strong>A change made because of it.</strong><br />
+<strong>The wrong answer gone.</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">10 / 12</p><h2>If everybody gets everything right</h2><div class="sbody">
+
+<p>That is a real result.</p>
+<p><strong>Ask again anyway — with a harder question.</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">11 / 12</p><h2>Production delivery</h2><div class="sbody">
+
+<p>The reduced mark. The one colour. The artwork against the fold.</p>
+<p><strong>Not your illustration on a photograph of a box.</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">12 / 12</p><h2>Before anyone leaves</h2><div class="sbody">
+
+<p><strong>Three questions with right answers.</strong><br />
+<strong>A named tester for each.</strong><br />
+<strong>A written note on any substitution.</strong></p>
+<p>Nobody leaves without all three.</p>
+</div></div></section></div><div class="dhud"><button type="button" id="prev">&larr; Back</button><span id="dcount"></span><span class="dright"><button type="button" id="fs">Full screen</button><button type="button" id="next">Next &rarr;</button></span></div></div>
+<script>
+(function(){
+  var d=document.getElementById('deck');
+  if(!d) return;
+  var s=[].slice.call(d.querySelectorAll('.slide')), i=0,
+      c=document.getElementById('dcount');
+  var pv=document.getElementById('prev'), nx=document.getElementById('next');
+  function show(n){ i=Math.max(0,Math.min(s.length-1,n));
+    s.forEach(function(el,k){el.classList.toggle('on',k===i);});
+    c.textContent=(i+1)+' / '+s.length;
+    pv.disabled=(i===0); nx.disabled=(i===s.length-1); }
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key===' '){show(i+1);e.preventDefault();}
+    else if(e.key==='ArrowLeft'){show(i-1);e.preventDefault();}
+    else if(e.key==='Home'){show(0);e.preventDefault();}
+    else if(e.key==='End'){show(s.length-1);e.preventDefault();}});
+  d.addEventListener('click',function(){ if(i<s.length-1) show(i+1); });
+  document.getElementById('next').addEventListener('click',function(e){e.stopPropagation();show(i+1);});
+  document.getElementById('prev').addEventListener('click',function(e){e.stopPropagation();show(i-1);});
+  var wrap=document.getElementById('deckwrap'), fsb=document.getElementById('fs');
+  function inFS(){return document.fullscreenElement||document.webkitFullscreenElement;}
+  function paint(on){ wrap.classList.toggle('presenting',on);
+    document.body.classList.toggle('presenting',on);
+    fsb.textContent=on?'Exit full screen':'Full screen';
+    if(on) d.focus(); }
+  fsb.addEventListener('click',function(e){ e.stopPropagation();
+    var on=!wrap.classList.contains('presenting');
+    paint(on);
+    try{ if(on){ (wrap.requestFullscreen||wrap.webkitRequestFullscreen||function(){}).call(wrap); }
+         else if(inFS()){ (document.exitFullscreen||document.webkitExitFullscreen).call(document); } }
+    catch(err){}
+  });
+  ['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){
+    document.addEventListener(ev,function(){ if(!inFS()) paint(false); });});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&wrap.classList.contains('presenting')) paint(false);});
+  d.addEventListener('click',function(e){
+    var b=e.target.closest('.opt'); if(!b) return;
+    e.stopPropagation();
+    var box=b.closest('.check'), fb=box.querySelector('.qfb'),
+        ok=b.dataset.k===box.dataset.answer;
+    box.querySelectorAll('.opt').forEach(function(o){o.classList.remove('picked');});
+    b.classList.add('picked');
+    box.classList.toggle('right',ok); box.classList.toggle('wrong',!ok);
+    var t=b.dataset.fb.replace(/^(Right|Yes|Correct)[.,]?\s*/i,'');
+    fb.innerHTML='<b>'+(ok?'Yes.':'Not this one.')+'</b> '+t;
+  },true);
+  var x=null;
+  d.addEventListener('touchstart',function(e){x=e.changedTouches[0].clientX;},{passive:true});
+  d.addEventListener('touchend',function(e){ if(x===null)return;
+    var dx=e.changedTouches[0].clientX-x; if(Math.abs(dx)>45) show(dx<0?i+1:i-1); x=null;},{passive:true});
+  show(0);
+})();
+</script>
+
+</main>
+<footer>
+  <p>DSGN 107 &middot; Digital Illustration</p>
+  <p class="fine">Student materials, generated from course source.</p>
+</footer>
+</body>
+</html>

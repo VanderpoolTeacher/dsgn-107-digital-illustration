@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-label="A flat carton dieline with cut lines solid, fold lines dashed, panel dimensions marked and fold positions labelled">
+  <title>Dieline — cut, fold, and where the artwork can go</title>
+  <rect width="900" height="480" fill="#ffffff"/>
+
+  <!-- ===================== the flat ===================== -->
+  <g transform="translate(150 90)">
+
+    <!-- CUT outline: solid -->
+    <path d="M 0,60 H 40 V 0 H 160 V 60 H 240 V 0 H 360 V 60 H 400 V 240 H 360 V 300 H 240 V 240 H 160 V 300 H 40 V 240 H 0 Z"
+          fill="none" stroke="#14181a" stroke-width="2.4"/>
+
+    <!-- FOLD lines: dashed -->
+    <g stroke="#0a7c93" stroke-width="1.6" stroke-dasharray="7 5">
+      <line x1="40" y1="60" x2="40" y2="240"/>
+      <line x1="160" y1="60" x2="160" y2="240"/>
+      <line x1="240" y1="60" x2="240" y2="240"/>
+      <line x1="360" y1="60" x2="360" y2="240"/>
+      <line x1="40" y1="60" x2="360" y2="60"/>
+      <line x1="40" y1="240" x2="360" y2="240"/>
+    </g>
+
+    <!-- panel labels -->
+    <g font-family="system-ui, sans-serif" font-size="13" fill="#56635f" text-anchor="middle">
+      <text x="100" y="155">front</text>
+      <text x="200" y="155">side</text>
+      <text x="300" y="155">back</text>
+      <text x="380" y="155">glue</text>
+      <text x="100" y="35">top flap</text>
+      <text x="300" y="35">top flap</text>
+    </g>
+
+    <!-- artwork safe zone on the front panel -->
+    <rect x="52" y="72" width="96" height="156" fill="none" stroke="#b41f62" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <text x="100" y="252" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#b41f62">safe area</text>
+
+    <!-- dimension: width of front panel -->
+    <g stroke="#14181a" stroke-width="1">
+      <line x1="40" y1="330" x2="160" y2="330"/>
+      <line x1="40" y1="324" x2="40" y2="336"/>
+      <line x1="160" y1="324" x2="160" y2="336"/>
+    </g>
+    <text x="100" y="352" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#14181a">120 mm</text>
+
+    <!-- dimension: height -->
+    <g stroke="#14181a" stroke-width="1">
+      <line x1="-30" y1="60" x2="-30" y2="240"/>
+      <line x1="-36" y1="60" x2="-24" y2="60"/>
+      <line x1="-36" y1="240" x2="-24" y2="240"/>
+    </g>
+    <text x="-42" y="155" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#14181a" transform="rotate(-90 -42 155)">80 mm</text>
+
+    <!-- fold position callout -->
+    <g stroke="#0a7c93" stroke-width="1">
+      <line x1="160" y1="255" x2="200" y2="285"/>
+    </g>
+    <text x="205" y="290" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#0a7c93">folds at 120 mm</text>
+  </g>
+
+  <!-- ===================== key ===================== -->
+  <g transform="translate(150 432)" font-family="system-ui, sans-serif" font-size="13" fill="#14181a">
+    <line x1="0" y1="-5" x2="34" y2="-5" stroke="#14181a" stroke-width="2.4"/>
+    <text x="42" y="0">cut</text>
+    <line x1="100" y1="-5" x2="134" y2="-5" stroke="#0a7c93" stroke-width="1.6" stroke-dasharray="7 5"/>
+    <text x="142" y="0">fold</text>
+    <line x1="205" y1="-5" x2="239" y2="-5" stroke="#b41f62" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <text x="247" y="0">safe area</text>
+    <text x="360" y="0" fill="#56635f">A constraint is a number, not a category.</text>
+  </g>
+</svg>

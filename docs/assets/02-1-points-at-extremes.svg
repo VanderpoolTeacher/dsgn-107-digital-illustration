@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="The same arc drawn twice: four anchor points placed at the extremes with tangent handles, beside nine points scattered along the curve">
+  <title>Points at the extremes, against points wherever the click landed</title>
+  <rect width="900" height="420" fill="#ffffff"/>
+
+  <!-- ================= LEFT: four points at the extremes ================= -->
+  <g transform="translate(60 70)">
+    <path d="M 0,180 C 0,80 80,0 180,0 C 280,0 360,80 360,180"
+          fill="none" stroke="#14181a" stroke-width="2.5"/>
+
+    <!-- handles, tangent to travel -->
+    <g stroke="#0a7c93" stroke-width="1.4">
+      <line x1="0" y1="180" x2="0" y2="80"/>
+      <line x1="80" y1="0" x2="280" y2="0"/>
+      <line x1="360" y1="180" x2="360" y2="80"/>
+    </g>
+    <g fill="#0a7c93">
+      <circle cx="0" cy="80" r="4"/><circle cx="80" cy="0" r="4"/>
+      <circle cx="280" cy="0" r="4"/><circle cx="360" cy="80" r="4"/>
+    </g>
+
+    <!-- anchors: only at the extremes -->
+    <g fill="#ffffff" stroke="#14181a" stroke-width="2.5">
+      <rect x="-6" y="174" width="12" height="12"/>
+      <rect x="174" y="-6" width="12" height="12"/>
+      <rect x="354" y="174" width="12" height="12"/>
+    </g>
+
+    <text x="180" y="252" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', serif" font-size="30" fill="#14181a">4 points</text>
+    <text x="180" y="282" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#56635f">at the extremes · handles along the direction of travel</text>
+  </g>
+
+  <!-- divider -->
+  <line x1="450" y1="60" x2="450" y2="330" stroke="#c9d4d2" stroke-width="1"/>
+
+  <!-- ================= RIGHT: nine scattered points ================= -->
+  <g transform="translate(500 70)">
+    <path d="M 0,180 C 0,80 80,0 180,0 C 280,0 360,80 360,180"
+          fill="none" stroke="#14181a" stroke-width="2.5"/>
+
+    <!-- anchors scattered along the same curve -->
+    <g fill="#ffffff" stroke="#14181a" stroke-width="2.5">
+      <rect x="-6" y="174" width="12" height="12"/>
+      <rect x="-4" y="123" width="12" height="12"/>
+      <rect x="7" y="76" width="12" height="12"/>
+      <rect x="35" y="34" width="12" height="12"/>
+      <rect x="82" y="6" width="12" height="12"/>
+      <rect x="174" y="-6" width="12" height="12"/>
+      <rect x="266" y="6" width="12" height="12"/>
+      <rect x="325" y="76" width="12" height="12"/>
+      <rect x="354" y="174" width="12" height="12"/>
+    </g>
+
+    <text x="180" y="252" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', serif" font-size="30" fill="#14181a">9 points</text>
+    <text x="180" y="282" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#56635f">wherever the click landed</text>
+  </g>
+
+  <text x="450" y="386" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#14181a">Same shape.</text>
+</svg>
