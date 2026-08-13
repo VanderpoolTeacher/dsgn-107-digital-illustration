@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Two rows of three illustrations of the same subject; the upper row differs in shape language, the lower row differs only in colour">
+  <title>Three directions, and one direction three times</title>
+  <rect width="900" height="520" fill="#ffffff"/>
+  <defs>
+    <!-- one subject: a tree. three shape languages. -->
+    <g id="geo"><circle cx="0" cy="-26" r="46" fill="#2e6e4e"/><rect x="-9" y="16" width="18" height="60" fill="#5a4632"/></g>
+    <g id="ang"><path d="M0,-78 L46,-4 L20,-4 L52,44 L-52,44 L-20,-4 L-46,-4 Z" fill="#2e6e4e"/><rect x="-8" y="44" width="16" height="32" fill="#5a4632"/></g>
+    <g id="org">
+      <path d="M-44,6 C-56,-26 -30,-56 -6,-52 C4,-76 44,-70 46,-40 C68,-28 58,6 32,10 C10,26 -26,24 -44,6 Z" fill="#2e6e4e"/>
+      <path d="M-5,10 C-3,34 -8,58 -6,76 L8,76 C6,54 9,32 6,10 Z" fill="#5a4632"/>
+    </g>
+  </defs>
+
+  <g transform="translate(0 20)">
+    <g transform="translate(180 110)"><use href="#geo"/></g>
+    <g transform="translate(450 110)"><use href="#ang"/></g>
+    <g transform="translate(720 110)"><use href="#org"/></g>
+  </g>
+
+  <line x1="60" y1="266" x2="840" y2="266" stroke="#c9d4d2" stroke-width="1"/>
+
+  <g transform="translate(0 290)">
+    <g transform="translate(180 110)"><circle cx="0" cy="-26" r="46" fill="#2e6e4e"/><rect x="-9" y="16" width="18" height="60" fill="#5a4632"/></g>
+    <g transform="translate(450 110)"><circle cx="0" cy="-26" r="46" fill="#0a7c93"/><rect x="-9" y="16" width="18" height="60" fill="#5a4632"/></g>
+    <g transform="translate(720 110)"><circle cx="0" cy="-26" r="46" fill="#b45a1f"/><rect x="-9" y="16" width="18" height="60" fill="#5a4632"/></g>
+  </g>
+  <text x="34" y="130" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="1.4" fill="#0a7c93" transform="rotate(-90 34 130)">THREE DIRECTIONS</text>
+  <text x="34" y="430" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="1.4" fill="#b41f62" transform="rotate(-90 34 430)">ONE DIRECTION, THREE COLOURWAYS</text>
+  <text x="450" y="504" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', serif" font-size="20" fill="#14181a">Would they make different decisions when you drew something new?</text>
+</svg>

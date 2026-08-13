@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="The same shape drawn three times with different stroke treatments — a fine even line, a heavy even line, and a line that swells and tapers">
+  <title>Stroke is a decision</title>
+  <rect width="900" height="340" fill="#ffffff"/>
+  <g fill="none" stroke="#14181a" stroke-linecap="round">
+    <path d="M 60,190 C 60,110 110,60 180,60 C 250,60 300,110 300,190" stroke-width="1.5"/>
+    <path d="M 360,190 C 360,110 410,60 480,60 C 550,60 600,110 600,190" stroke-width="11"/>
+  </g>
+  <path d="M 660,190 C 660,112 710,62 780,62 C 850,62 900,112 900,190
+           L 893,190 C 893,118 846,72 780,72 C 714,72 667,118 667,190 Z" fill="#14181a" transform="translate(-30 0)"/>
+  <path d="M 636,188 C 638,120 690,66 750,66 C 812,66 862,120 866,188
+           L 852,188 C 848,130 806,84 750,84 C 694,84 654,130 650,188 Z" fill="#14181a"/>
+  <g font-family="system-ui, sans-serif" font-size="15" fill="#56635f" text-anchor="middle">
+    <text x="180" y="248">uniform hairline</text>
+    <text x="480" y="248">uniform heavy</text>
+    <text x="750" y="248">tapered profile</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="13" fill="#7c8987" text-anchor="middle">
+    <text x="180" y="272">drafted, technical</text>
+    <text x="480" y="272">deliberate, blunt</text>
+    <text x="750" y="272">drawn by a hand</text>
+  </g>
+  <text x="450" y="316" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', serif" font-size="20" fill="#14181a">Three drawings. One shape.</text>
+</svg>

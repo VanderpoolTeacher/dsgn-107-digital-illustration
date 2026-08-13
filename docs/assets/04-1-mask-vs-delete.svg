@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="A texture cropped by a mask and by deletion, each shown again after the crop is repositioned — only the masked version still has material outside the crop">
+  <title>A mask keeps the file workable</title>
+  <rect width="900" height="520" fill="#ffffff"/>
+  <defs>
+    <pattern id="tex" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#e6efec"/>
+      <path d="M0,16 L16,0 M-4,4 L4,-4 M12,20 L20,12" stroke="#0a7c93" stroke-width="2.5"/>
+    </pattern>
+    <clipPath id="cp"><circle cx="0" cy="0" r="58"/></clipPath>
+  </defs>
+
+  <text x="235" y="40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#14181a"><tspan font-weight="700">Masked</tspan></text>
+  <text x="665" y="40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#14181a"><tspan font-weight="700">Overhang deleted</tspan></text>
+  <line x1="450" y1="58" x2="450" y2="470" stroke="#c9d4d2" stroke-width="1"/>
+
+  <text x="60" y="106" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#7c8987">AS BUILT</text>
+  <!-- masked: full texture present, clipped -->
+  <g transform="translate(235 180)">
+    <rect x="-110" y="-90" width="220" height="180" fill="url(#tex)" opacity="0.28"/>
+    <g clip-path="url(#cp)"><rect x="-110" y="-90" width="220" height="180" fill="url(#tex)"/></g>
+    <circle cx="0" cy="0" r="58" fill="none" stroke="#14181a" stroke-width="2"/>
+  </g>
+  <text x="235" y="290" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#7c8987">the rest of the texture is still there, hidden</text>
+
+  <!-- deleted: only the disc exists -->
+  <g transform="translate(665 180)">
+    <g clip-path="url(#cp)"><rect x="-110" y="-90" width="220" height="180" fill="url(#tex)"/></g>
+    <circle cx="0" cy="0" r="58" fill="none" stroke="#14181a" stroke-width="2"/>
+  </g>
+  <text x="665" y="290" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#7c8987">everything outside the crop is gone</text>
+
+  <line x1="60" y1="330" x2="840" y2="330" stroke="#c9d4d2" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="60" y="366" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#7c8987">CROP MOVED UP AND LEFT</text>
+
+  <g transform="translate(235 424)">
+    <g clip-path="url(#cp)"><rect x="-70" y="-50" width="220" height="180" fill="url(#tex)"/></g>
+    <circle cx="0" cy="0" r="58" fill="none" stroke="#14181a" stroke-width="2"/>
+  </g>
+  <g transform="translate(665 424)">
+    <g clip-path="url(#cp)"><rect x="-70" y="-50" width="152" height="122" fill="url(#tex)"/></g>
+    <path d="M -58,0 A 58,58 0 0 1 0,-58 L 0,0 Z" fill="none"/>
+    <circle cx="0" cy="0" r="58" fill="none" stroke="#14181a" stroke-width="2" stroke-dasharray="4 4"/>
+    <text x="0" y="6" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#b41f62">nothing left to move</text>
+  </g>
+
+  <text x="450" y="500" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', serif" font-size="20" fill="#14181a">The reason is not that it is clever. It is that the file stays workable.</text>
+</svg>

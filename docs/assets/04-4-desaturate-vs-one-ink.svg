@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="One mark in full colour, desaturated to grey tones, and rebuilt in a single flat ink — the desaturated version keeps tonal separation the one-ink version does not">
+  <title>Desaturating is not one ink</title>
+  <rect width="900" height="400" fill="#ffffff"/>
+  <defs>
+    <g id="m2">
+      <path d="M 0,-60 L 52,-30 L 52,30 L 0,60 L -52,30 L -52,-30 Z"/>
+    </g>
+    <g id="m2i">
+      <circle cx="0" cy="-6" r="22"/>
+      <rect x="-8" y="14" width="16" height="34" rx="6"/>
+    </g>
+  </defs>
+
+  <!-- full colour: two hues, similar value -->
+  <g transform="translate(150 150)">
+    <g fill="#2e6e4e"><use href="#m2"/></g>
+    <g fill="#0a7c93"><use href="#m2i"/></g>
+  </g>
+  <text x="150" y="262" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#56635f">full colour</text>
+  <text x="150" y="286" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#7c8987">two hues, similar value</text>
+
+  <!-- desaturated: still separates -->
+  <g transform="translate(450 150)">
+    <g fill="#6f6f6f"><use href="#m2"/></g>
+    <g fill="#8f8f8f"><use href="#m2i"/></g>
+  </g>
+  <text x="450" y="262" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#56635f">desaturated</text>
+  <text x="450" y="286" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#7c8987">still separating — a lie about the press</text>
+
+  <!-- one flat ink: collapses -->
+  <g transform="translate(750 150)">
+    <g fill="#14181a"><use href="#m2"/></g>
+    <g fill="#14181a"><use href="#m2i"/></g>
+  </g>
+  <text x="750" y="262" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#56635f">one flat ink</text>
+  <text x="750" y="286" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#b41f62">one shape — the colour was doing the drawing</text>
+
+  <text x="450" y="356" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', serif" font-size="20" fill="#14181a">The gap between the second and the third is the content.</text>
+  <text x="450" y="382" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#56635f">Rebuild in one flat colour. Do not desaturate.</text>
+</svg>

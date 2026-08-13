@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="The same padlock drawn two ways, with anchor points shown — one file has points scattered along every edge, the other has points only at the extremes">
+  <title>The same padlock, twice</title>
+  <rect width="900" height="560" fill="#ffffff"/>
+
+  <!-- ================= LEFT — DRAWN FREEHAND ================= -->
+  <g transform="translate(150 70)">
+    <!-- the picture -->
+    <g fill="#14181a">
+      <path d="M 40,84 C 40,40 68,16 100,16 C 132,16 160,40 160,84 L 160,110 L 140,110 L 140,84
+               C 140,52 122,36 100,36 C 78,36 60,52 60,84 L 60,110 L 40,110 Z"/>
+      <rect x="18" y="110" width="164" height="126" rx="14"/>
+    </g>
+    <circle cx="100" cy="163" r="15" fill="#ffffff"/>
+    <rect x="93" y="170" width="14" height="34" rx="6" fill="#ffffff"/>
+    <text x="100" y="290" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#56635f">drawn freehand</text>
+  </g>
+
+  <!-- points scattered along every edge -->
+  <g transform="translate(150 330)">
+    <g fill="none" stroke="#c9d4d2" stroke-width="1.4">
+      <path d="M 40,84 C 40,40 68,16 100,16 C 132,16 160,40 160,84 L 160,110 L 140,110 L 140,84
+               C 140,52 122,36 100,36 C 78,36 60,52 60,84 L 60,110 L 40,110 Z"/>
+      <rect x="18" y="110" width="164" height="126" rx="14"/>
+      <circle cx="100" cy="163" r="15"/>
+      <rect x="93" y="170" width="14" height="34" rx="6"/>
+    </g>
+    <g fill="#ffffff" stroke="#b41f62" stroke-width="1.8">
+      <!-- shackle, scattered -->
+      <rect x="37" y="81" width="6" height="6"/><rect x="38" y="66" width="6" height="6"/>
+      <rect x="43" y="52" width="6" height="6"/><rect x="52" y="38" width="6" height="6"/>
+      <rect x="65" y="26" width="6" height="6"/><rect x="81" y="17" width="6" height="6"/>
+      <rect x="97" y="13" width="6" height="6"/><rect x="113" y="17" width="6" height="6"/>
+      <rect x="129" y="26" width="6" height="6"/><rect x="142" y="38" width="6" height="6"/>
+      <rect x="151" y="52" width="6" height="6"/><rect x="156" y="66" width="6" height="6"/>
+      <rect x="157" y="81" width="6" height="6"/><rect x="157" y="107" width="6" height="6"/>
+      <rect x="137" y="107" width="6" height="6"/><rect x="137" y="81" width="6" height="6"/>
+      <rect x="135" y="68" width="6" height="6"/><rect x="129" y="56" width="6" height="6"/>
+      <rect x="118" y="44" width="6" height="6"/><rect x="104" y="34" width="6" height="6"/>
+      <rect x="89" y="34" width="6" height="6"/><rect x="75" y="44" width="6" height="6"/>
+      <rect x="64" y="56" width="6" height="6"/><rect x="58" y="68" width="6" height="6"/>
+      <rect x="57" y="81" width="6" height="6"/><rect x="57" y="107" width="6" height="6"/>
+      <rect x="37" y="107" width="6" height="6"/>
+      <!-- body, scattered -->
+      <rect x="15" y="118" width="6" height="6"/><rect x="15" y="150" width="6" height="6"/>
+      <rect x="15" y="182" width="6" height="6"/><rect x="15" y="214" width="6" height="6"/>
+      <rect x="22" y="230" width="6" height="6"/><rect x="55" y="233" width="6" height="6"/>
+      <rect x="88" y="233" width="6" height="6"/><rect x="121" y="233" width="6" height="6"/>
+      <rect x="154" y="233" width="6" height="6"/><rect x="176" y="222" width="6" height="6"/>
+      <rect x="179" y="190" width="6" height="6"/><rect x="179" y="158" width="6" height="6"/>
+      <rect x="179" y="126" width="6" height="6"/><rect x="170" y="110" width="6" height="6"/>
+      <rect x="137" y="107" width="6" height="6"/><rect x="104" y="107" width="6" height="6"/>
+      <rect x="71" y="107" width="6" height="6"/><rect x="38" y="107" width="6" height="6"/>
+      <!-- keyhole, scattered -->
+      <rect x="97" y="145" width="6" height="6"/><rect x="109" y="152" width="6" height="6"/>
+      <rect x="112" y="165" width="6" height="6"/><rect x="104" y="176" width="6" height="6"/>
+      <rect x="90" y="176" width="6" height="6"/><rect x="82" y="165" width="6" height="6"/>
+      <rect x="85" y="152" width="6" height="6"/><rect x="90" y="198" width="6" height="6"/>
+      <rect x="104" y="198" width="6" height="6"/>
+    </g>
+  </g>
+
+  <!-- divider -->
+  <line x1="450" y1="50" x2="450" y2="510" stroke="#c9d4d2" stroke-width="1"/>
+
+  <!-- ================= RIGHT — BUILT FROM PRIMITIVES ================= -->
+  <g transform="translate(600 70)">
+    <g fill="#14181a">
+      <path d="M 40,84 C 40,40 68,16 100,16 C 132,16 160,40 160,84 L 160,110 L 140,110 L 140,84
+               C 140,52 122,36 100,36 C 78,36 60,52 60,84 L 60,110 L 40,110 Z"/>
+      <rect x="18" y="110" width="164" height="126" rx="14"/>
+    </g>
+    <circle cx="100" cy="163" r="15" fill="#ffffff"/>
+    <rect x="93" y="170" width="14" height="34" rx="6" fill="#ffffff"/>
+    <text x="100" y="290" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#56635f">built from primitives</text>
+  </g>
+
+  <!-- points at the extremes only -->
+  <g transform="translate(600 330)">
+    <g fill="none" stroke="#c9d4d2" stroke-width="1.4">
+      <path d="M 40,84 C 40,40 68,16 100,16 C 132,16 160,40 160,84 L 160,110 L 140,110 L 140,84
+               C 140,52 122,36 100,36 C 78,36 60,52 60,84 L 60,110 L 40,110 Z"/>
+      <rect x="18" y="110" width="164" height="126" rx="14"/>
+      <circle cx="100" cy="163" r="15"/>
+      <rect x="93" y="170" width="14" height="34" rx="6"/>
+    </g>
+    <g fill="#ffffff" stroke="#0a7c93" stroke-width="1.8">
+      <rect x="37" y="81" width="6" height="6"/><rect x="97" y="13" width="6" height="6"/>
+      <rect x="157" y="81" width="6" height="6"/><rect x="157" y="107" width="6" height="6"/>
+      <rect x="137" y="107" width="6" height="6"/><rect x="137" y="81" width="6" height="6"/>
+      <rect x="97" y="33" width="6" height="6"/><rect x="57" y="81" width="6" height="6"/>
+      <rect x="57" y="107" width="6" height="6"/><rect x="37" y="107" width="6" height="6"/>
+      <rect x="15" y="127" width="6" height="6"/><rect x="15" y="220" width="6" height="6"/>
+      <rect x="179" y="127" width="6" height="6"/><rect x="179" y="220" width="6" height="6"/>
+      <rect x="97" y="145" width="6" height="6"/><rect x="112" y="160" width="6" height="6"/>
+      <rect x="97" y="175" width="6" height="6"/><rect x="82" y="160" width="6" height="6"/>
+    </g>
+  </g>
+
+  <!-- counts -->
+  <text x="250" y="536" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', serif" font-size="30" fill="#b41f62">54 points</text>
+  <text x="700" y="536" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', serif" font-size="30" fill="#0a7c93">18 points</text>
+  <text x="450" y="34" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', serif" font-size="21" fill="#14181a">Same picture.</text>
+</svg>

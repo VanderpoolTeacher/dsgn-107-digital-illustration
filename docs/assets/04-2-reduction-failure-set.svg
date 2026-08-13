@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-label="Two marks shown at full size and at sixteen millimetres — one survives the reduction, the other fills in solid and loses its counters">
+  <title>What survives at 16 mm — printed, never projected</title>
+  <rect width="900" height="620" fill="#ffffff"/>
+
+  <text x="450" y="40" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="1.6" fill="#b41f62">PRINT AT 100% · MEASURE BEFORE YOU TRUST IT</text>
+
+  <!-- ===================== MARK A — SURVIVES ===================== -->
+  <g transform="translate(120 90)">
+    <text x="0" y="0" font-family="system-ui, sans-serif" font-size="14" fill="#56635f">Mark A — heavy strokes, open counters</text>
+
+    <!-- full size: 120px -->
+    <g transform="translate(0 24)">
+      <g fill="none" stroke="#14181a" stroke-width="16" stroke-linecap="butt">
+        <circle cx="60" cy="60" r="44"/>
+      </g>
+      <rect x="52" y="0" width="16" height="52" fill="#ffffff"/>
+      <rect x="52" y="8" width="16" height="46" fill="#14181a"/>
+      <text x="60" y="150" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#7c8987">full size</text>
+    </g>
+
+    <!-- 16 mm ≈ 60px at 96dpi print scale; drawn at 60 -->
+    <g transform="translate(210 54)">
+      <g fill="none" stroke="#14181a" stroke-width="8">
+        <circle cx="30" cy="30" r="22"/>
+      </g>
+      <rect x="26" y="0" width="8" height="26" fill="#ffffff"/>
+      <rect x="26" y="4" width="8" height="23" fill="#14181a"/>
+      <text x="30" y="90" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#7c8987">16 mm</text>
+    </g>
+
+    <text x="330" y="90" font-family="Georgia, 'Iowan Old Style', serif" font-size="22" fill="#2e6e4e">Survives.</text>
+    <text x="330" y="116" font-family="system-ui, sans-serif" font-size="13" fill="#56635f">The counter is still open. The stroke still reads.</text>
+  </g>
+
+  <line x1="80" y1="290" x2="820" y2="290" stroke="#c9d4d2" stroke-width="1"/>
+
+  <!-- ===================== MARK B — FILLS IN ===================== -->
+  <g transform="translate(120 330)">
+    <text x="0" y="0" font-family="system-ui, sans-serif" font-size="14" fill="#56635f">Mark B — fine detail, tight counters, thin strokes</text>
+
+    <!-- full size -->
+    <g transform="translate(0 24)">
+      <g fill="none" stroke="#14181a" stroke-width="3">
+        <circle cx="60" cy="60" r="46"/>
+        <circle cx="60" cy="60" r="37"/>
+        <circle cx="60" cy="60" r="10"/>
+      </g>
+      <g stroke="#14181a" stroke-width="2">
+        <line x1="60" y1="14" x2="60" y2="50"/><line x1="60" y1="70" x2="60" y2="106"/>
+        <line x1="14" y1="60" x2="50" y2="60"/><line x1="70" y1="60" x2="106" y2="60"/>
+        <line x1="27" y1="27" x2="52" y2="52"/><line x1="68" y1="68" x2="93" y2="93"/>
+        <line x1="93" y1="27" x2="68" y2="52"/><line x1="52" y1="68" x2="27" y2="93"/>
+      </g>
+      <text x="60" y="150" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#7c8987">full size</text>
+    </g>
+
+    <!-- 16 mm — strokes now below the reproducible minimum, counters closed -->
+    <g transform="translate(210 54)">
+      <circle cx="30" cy="30" r="24" fill="#14181a"/>
+      <circle cx="30" cy="30" r="16.5" fill="#14181a"/>
+      <circle cx="30" cy="30" r="5" fill="#14181a"/>
+      <text x="30" y="90" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#7c8987">16 mm</text>
+    </g>
+
+    <text x="330" y="90" font-family="Georgia, 'Iowan Old Style', serif" font-size="22" fill="#b41f62">Fills in.</text>
+    <text x="330" y="116" font-family="system-ui, sans-serif" font-size="13" fill="#56635f">Counters closed. Strokes merged. The rings are gone.</text>
+  </g>
+
+  <text x="450" y="592" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', serif" font-size="19" fill="#14181a">Look at the paper, not the screen.</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="A competently built mug drawn from primitives, supplied for students without a usable week one file to practise path editing on">
+  <title>Supplied form — built from primitives, for editing</title>
+  <rect width="600" height="600" fill="#ffffff"/>
+  <!-- body: rectangle with rounded base -->
+  <path d="M 170,180 L 350,180 L 350,400 Q 350,440 310,440 L 210,440 Q 170,440 170,400 Z" fill="#2e6e4e" stroke="#14181a" stroke-width="4"/>
+  <!-- handle: ellipse minus smaller ellipse -->
+  <path d="M 350,230 A 62,62 0 1 1 350,354 L 350,326 A 34,34 0 1 0 350,258 Z" fill="#2e6e4e" stroke="#14181a" stroke-width="4"/>
+  <!-- rim: ellipse -->
+  <ellipse cx="260" cy="180" rx="90" ry="26" fill="#e6efec" stroke="#14181a" stroke-width="4"/>
+  <ellipse cx="260" cy="180" rx="64" ry="16" fill="#14181a" opacity="0.18"/>
+  <text x="300" y="510" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#56635f">body · handle · rim — three named groups</text>
+  <text x="300" y="540" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#7c8987">Rebuild the edges primitives could not make correctly.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="A large percentage set in type beside a decorative illustration, and a second image whose own proportions carry the same comparison">
+  <title>Decorating a number, and drawing the comparison</title>
+  <rect width="900" height="420" fill="#ffffff"/>
+  <line x1="450" y1="60" x2="450" y2="360" stroke="#c9d4d2" stroke-width="1"/>
+
+  <!-- LEFT: decorated number -->
+  <text x="235" y="46" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#b41f62">DECORATING THE NUMBER</text>
+  <text x="200" y="212" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', serif" font-size="96" fill="#14181a">73%</text>
+  <g transform="translate(348 176)">
+    <circle cx="0" cy="-18" r="17" fill="#2e6e4e"/>
+    <path d="M -20,4 L 20,4 L 26,44 L -26,44 Z" fill="#2e6e4e"/>
+  </g>
+  <text x="235" y="272" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#56635f">tells you a number and asks you to be impressed</text>
+
+  <!-- RIGHT: the shape IS the statistic -->
+  <text x="665" y="46" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#2e6e4e">DRAWING THE COMPARISON</text>
+  <g transform="translate(530 96)">
+    <g id="dots"></g>
+  </g>
+  <g transform="translate(534 100)" font-size="0">
+    <!-- 10 x 10 grid, 73 filled -->
+  </g>
+  <g transform="translate(534 100)">
+    <g fill="#2e6e4e">
+      <!-- rows 1-7 fully filled (70) -->
+    </g>
+  </g>
+  <g transform="translate(534 100)" id="grid">
+    <g fill="#2e6e4e"><rect x="0" y="0" width="18" height="18" rx="9"/><rect x="26" y="0" width="18" height="18" rx="9"/><rect x="52" y="0" width="18" height="18" rx="9"/><rect x="78" y="0" width="18" height="18" rx="9"/><rect x="104" y="0" width="18" height="18" rx="9"/><rect x="130" y="0" width="18" height="18" rx="9"/><rect x="156" y="0" width="18" height="18" rx="9"/><rect x="182" y="0" width="18" height="18" rx="9"/><rect x="208" y="0" width="18" height="18" rx="9"/><rect x="234" y="0" width="18" height="18" rx="9"/></g>
+    <g fill="#2e6e4e" transform="translate(0 26)"><rect x="0" y="0" width="18" height="18" rx="9"/><rect x="26" y="0" width="18" height="18" rx="9"/><rect x="52" y="0" width="18" height="18" rx="9"/><rect x="78" y="0" width="18" height="18" rx="9"/><rect x="104" y="0" width="18" height="18" rx="9"/><rect x="130" y="0" width="18" height="18" rx="9"/><rect x="156" y="0" width="18" height="18" rx="9"/><rect x="182" y="0" width="18" height="18" rx="9"/><rect x="208" y="0" width="18" height="18" rx="9"/><rect x="234" y="0" width="18" height="18" rx="9"/></g>
+    <g fill="#2e6e4e" transform="translate(0 52)"><rect x="0" y="0" width="18" height="18" rx="9"/><rect x="26" y="0" width="18" height="18" rx="9"/><rect x="52" y="0" width="18" height="18" rx="9"/><rect x="78" y="0" width="18" height="18" rx="9"/><rect x="104" y="0" width="18" height="18" rx="9"/><rect x="130" y="0" width="18" height="18" rx="9"/><rect x="156" y="0" width="18" height="18" rx="9"/><rect x="182" y="0" width="18" height="18" rx="9"/><rect x="208" y="0" width="18" height="18" rx="9"/><rect x="234" y="0" width="18" height="18" rx="9"/></g>
+    <g fill="#2e6e4e" transform="translate(0 78)"><rect x="0" y="0" width="18" height="18" rx="9"/><rect x="26" y="0" width="18" height="18" rx="9"/><rect x="52" y="0" width="18" height="18" rx="9"/><rect x="78" y="0" width="18" height="18" rx="9"/><rect x="104" y="0" width="18" height="18" rx="9"/><rect x="130" y="0" width="18" height="18" rx="9"/><rect x="156" y="0" width="18" height="18" rx="9"/><rect x="182" y="0" width="18" height="18" rx="9"/><rect x="208" y="0" width="18" height="18" rx="9"/><rect x="234" y="0" width="18" height="18" rx="9"/></g>
+    <g fill="#2e6e4e" transform="translate(0 104)"><rect x="0" y="0" width="18" height="18" rx="9"/><rect x="26" y="0" width="18" height="18" rx="9"/><rect x="52" y="0" width="18" height="18" rx="9"/><rect x="78" y="0" width="18" height="18" rx="9"/><rect x="104" y="0" width="18" height="18" rx="9"/><rect x="130" y="0" width="18" height="18" rx="9"/><rect x="156" y="0" width="18" height="18" rx="9"/><rect x="182" y="0" width="18" height="18" rx="9"/><rect x="208" y="0" width="18" height="18" rx="9"/><rect x="234" y="0" width="18" height="18" rx="9"/></g>
+    <g fill="#2e6e4e" transform="translate(0 130)"><rect x="0" y="0" width="18" height="18" rx="9"/><rect x="26" y="0" width="18" height="18" rx="9"/><rect x="52" y="0" width="18" height="18" rx="9"/><rect x="78" y="0" width="18" height="18" rx="9"/><rect x="104" y="0" width="18" height="18" rx="9"/><rect x="130" y="0" width="18" height="18" rx="9"/><rect x="156" y="0" width="18" height="18" rx="9"/><rect x="182" y="0" width="18" height="18" rx="9"/><rect x="208" y="0" width="18" height="18" rx="9"/><rect x="234" y="0" width="18" height="18" rx="9"/></g>
+    <g fill="#2e6e4e" transform="translate(0 156)"><rect x="0" y="0" width="18" height="18" rx="9"/><rect x="26" y="0" width="18" height="18" rx="9"/><rect x="52" y="0" width="18" height="18" rx="9"/><rect x="78" y="0" width="18" height="18" rx="9"/><rect x="104" y="0" width="18" height="18" rx="9"/><rect x="130" y="0" width="18" height="18" rx="9"/><rect x="156" y="0" width="18" height="18" rx="9"/><rect x="182" y="0" width="18" height="18" rx="9"/><rect x="208" y="0" width="18" height="18" rx="9"/><rect x="234" y="0" width="18" height="18" rx="9"/></g>
+    <g fill="#2e6e4e" transform="translate(0 182)"><rect x="0" y="0" width="18" height="18" rx="9"/><rect x="26" y="0" width="18" height="18" rx="9"/><rect x="52" y="0" width="18" height="18" rx="9"/></g>
+    <g fill="#d8e2df" transform="translate(78 182)"><rect x="0" y="0" width="18" height="18" rx="9"/><rect x="26" y="0" width="18" height="18" rx="9"/><rect x="52" y="0" width="18" height="18" rx="9"/><rect x="78" y="0" width="18" height="18" rx="9"/><rect x="104" y="0" width="18" height="18" rx="9"/><rect x="130" y="0" width="18" height="18" rx="9"/><rect x="156" y="0" width="18" height="18" rx="9"/></g>
+    <g fill="#d8e2df" transform="translate(0 208)"><rect x="0" y="0" width="18" height="18" rx="9"/><rect x="26" y="0" width="18" height="18" rx="9"/><rect x="52" y="0" width="18" height="18" rx="9"/><rect x="78" y="0" width="18" height="18" rx="9"/><rect x="104" y="0" width="18" height="18" rx="9"/><rect x="130" y="0" width="18" height="18" rx="9"/><rect x="156" y="0" width="18" height="18" rx="9"/><rect x="182" y="0" width="18" height="18" rx="9"/><rect x="208" y="0" width="18" height="18" rx="9"/><rect x="234" y="0" width="18" height="18" rx="9"/></g>
+    <g fill="#d8e2df" transform="translate(0 234)"><rect x="0" y="0" width="18" height="18" rx="9"/><rect x="26" y="0" width="18" height="18" rx="9"/><rect x="52" y="0" width="18" height="18" rx="9"/><rect x="78" y="0" width="18" height="18" rx="9"/><rect x="104" y="0" width="18" height="18" rx="9"/><rect x="130" y="0" width="18" height="18" rx="9"/><rect x="156" y="0" width="18" height="18" rx="9"/><rect x="182" y="0" width="18" height="18" rx="9"/><rect x="208" y="0" width="18" height="18" rx="9"/><rect x="234" y="0" width="18" height="18" rx="9"/></g>
+  </g>
+  <text x="665" y="392" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#56635f">you see the comparison before you read anything</text>
+</svg>
